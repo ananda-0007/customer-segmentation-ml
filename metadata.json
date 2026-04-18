@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Customer Segmentation Dashboard",
+  "description": "An interactive ML dashboard for customer segmentation using K-Means clustering, featuring data visualization, distribution analysis, and real-time prediction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "Data Analysis",
+    "Machine Learning",
+    "Interactive Visualization"
+  ]
+}
